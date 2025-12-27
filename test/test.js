@@ -1,0 +1,1 @@
+console.log("This is test1.js in the .devcontainer/test.js directory.");
